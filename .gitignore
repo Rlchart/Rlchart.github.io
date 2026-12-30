@@ -1,0 +1,7 @@
+admin.html
+assets/css/admin.css
+assets/js/admin.js
+server.py
+start-server.bat
+__pycache__/
+*.pyc

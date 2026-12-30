@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Welcome • Portfolio</title>
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <link rel="stylesheet" href="assets/css/liquid-topbar.css" />
+  <script defer src="assets/js/player-model-data.js"></script>
+  <script defer src="assets/js/home-player.js?v=2"></script>
+  <script defer src="data/entries.js"></script>
+  <script defer src="assets/js/entries-loader.js"></script>
+  <script defer src="assets/js/liquid-topbar.js"></script>
+</head>
+<body class="liquid-subpage" data-active-page="home">
+  <svg class="sr-only" aria-hidden="true" width="0" height="0" focusable="false">
+    <filter id="pixel-crisp" color-interpolation-filters="sRGB">
+      <feMorphology operator="erode" radius="0.45 0.3" />
+      <feComponentTransfer>
+        <feFuncA type="discrete" tableValues="0 1" />
+      </feComponentTransfer>
+    </filter>
+    <filter id="pixel-crisp-home" color-interpolation-filters="sRGB">
+      <feComponentTransfer>
+        <feFuncA type="discrete" tableValues="0 1" />
+      </feComponentTransfer>
+    </filter>
+  </svg>
+  <header class="liquid-subnav" aria-label="Hauptnavigation">
+    <section class="island-stage" data-page="home" data-base-color="#e56730" data-home-id="home" data-home-label="Welcome" data-home-color="#e56730" aria-label="Navigation">
+      <canvas class="liquid-canvas" aria-hidden="true"></canvas>
+      <div class="island-hit">
+        <div class="island-heading">
+          <h1 class="island-title">
+            <button class="island-toggle" type="button" aria-expanded="false" aria-controls="island-links">Welcome</button>
+          </h1>
+        </div>
+        <nav id="island-links" aria-label="Bereiche">
+          <a href="#pixelart" data-tab="pixelart" data-label="Pixelart" data-color="#2f94c9">Pixelart</a>
+          <a href="#building" data-tab="building" data-label="Building" data-color="#c9ae4a">Building</a>
+          <a href="#development" data-tab="development" data-label="Development" data-color="#d03486">Development</a>
+        </nav>
+      </div>
+    </section>
+  </header>
+
+  <section class="home-player-stage" aria-hidden="true">
+    <div class="home-player-box">
+      <canvas class="home-player-canvas" width="180" height="240"></canvas>
+    </div>
+  </section>
+
+  <main class="page">
+    <section data-tab-panel="home" hidden></section>
+
+    <section data-tab-panel="pixelart" aria-label="Pixelart" hidden>
+      <div class="grid">
+        <article class="card pixel-box" style="--card-index: 0">
+          <div class="card__thumb">PIXELART 01</div>
+          <h3 class="card__title">Projekt Platzhalter 1</h3>
+          <p class="card__text">Hier kannst du dein erstes Kunst- oder Designprojekt inklusive Vorschau einfügen.</p>
+        </article>
+        <article class="card pixel-box" style="--card-index: 1">
+          <div class="card__thumb">PIXELART 02</div>
+          <h3 class="card__title">Projekt Platzhalter 2</h3>
+          <p class="card__text">Ein weiterer Slot für Skizzen, Pixel-Sprites, Renderings oder Banner.</p>
+        </article>
+        <article class="card pixel-box" style="--card-index: 2">
+          <div class="card__thumb">PIXELART 03</div>
+          <h3 class="card__title">Projekt Platzhalter 3</h3>
+          <p class="card__text">Ideal für Studien, Farbkonzepte oder abgeschlossene Auftragsarbeiten.</p>
+        </article>
+      </div>
+    </section>
+
+    <section data-tab-panel="building" aria-label="Building" hidden>
+      <div class="grid">
+        <article class="card pixel-box" style="--card-index: 0">
+          <div class="card__thumb">BUILD 01</div>
+          <h3 class="card__title">Projekt Platzhalter 1</h3>
+          <p class="card__text">Zeige hier Screenshots, Renderings oder Timelapses deines ersten Bauwerks.</p>
+        </article>
+        <article class="card pixel-box" style="--card-index: 1">
+          <div class="card__thumb">BUILD 02</div>
+          <h3 class="card__title">Projekt Platzhalter 2</h3>
+          <p class="card__text">Platz für Landschaftsdesign, Lobbys, Städte oder modulare Bau-Sets.</p>
+        </article>
+        <article class="card pixel-box" style="--card-index: 2">
+          <div class="card__thumb">BUILD 03</div>
+          <h3 class="card__title">Projekt Platzhalter 3</h3>
+          <p class="card__text">Ersetze diesen Block einfach durch deine fertigen Bauprojekte und Details.</p>
+        </article>
+      </div>
+    </section>
+
+    <section data-tab-panel="development" aria-label="Development" hidden>
+      <div class="grid">
+        <article class="card pixel-box" style="--card-index: 0">
+          <div class="card__thumb">DEV 01</div>
+          <h3 class="card__title">Projekt Platzhalter 1</h3>
+          <p class="card__text">Beschreibe hier dein erstes Software-, Web- oder Plugin-Projekt samt Tech-Stack.</p>
+        </article>
+        <article class="card pixel-box" style="--card-index: 1">
+          <div class="card__thumb">DEV 02</div>
+          <h3 class="card__title">Projekt Platzhalter 2</h3>
+          <p class="card__text">Platz für Open-Source-Repositories, CLI-Tools oder interaktive Demos.</p>
+        </article>
+        <article class="card pixel-box" style="--card-index: 2">
+          <div class="card__thumb">DEV 03</div>
+          <h3 class="card__title">Projekt Platzhalter 3</h3>
+          <p class="card__text">Ideal für Prototypen, Shader, APIs oder Automatisierungen.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="liquid-footer">
+    <nav aria-label="Bereiche im Footer">
+      <a href="#home" data-goto-tab="home">Home</a>
+    </nav>
+    <p>© 2026 Tqpez</p>
+  </footer>
+</body>
+</html>
